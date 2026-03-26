@@ -1,0 +1,23 @@
+# SQL Server local artifacts (never commit)
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+
+# SQL tooling outputs
+*.dacpac
+*.bacpac
+*.publish.xml
+*.profile.xml
+
+# Logs / temp
+*.log
+*.tmp
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
